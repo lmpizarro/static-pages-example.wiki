@@ -38,7 +38,7 @@ El sonidista entiende el guión.
 El sonidista planifica su trabajo desde el guión.
 
 
-### [Clase 5](notas115.html) - El rodaje
+### [Clase 5](notas115.md) - El rodaje
 
 El plan de rodaje y su influencia en la postproducción.
 La película y el sonido directo.
